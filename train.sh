@@ -1,0 +1,21 @@
+CUDA_VISIBLE_DEVICES=0,1,2,3,4,5,6,7 python -u run.py \
+  --task_name anomaly_detection \
+  --is_training 1 \
+  --root_path "./balanced_data" \
+  --data_path balanced_window_fault_detection_data.csv \
+  --model_id crane_fault_detection_timesnet \
+  --model TimesNet \
+  --data custom_anomaly  \
+  --features M \
+  --seq_len 30 \
+  --pred_len 0 \
+  --enc_in 196 \
+  --c_out 196 \
+  --d_model 256 \
+  --d_ff 512 \
+  --e_layers 3 \
+  --batch_size 16 \
+  --train_epochs 20 \
+  --checkpoints "./saves/" \
+  --patience 3 \
+  --anomaly_ratio 0.438

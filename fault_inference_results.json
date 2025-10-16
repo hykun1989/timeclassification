@@ -1,0 +1,450 @@
+{
+  "predictions": {
+    "fault_predictions": [
+      {
+        "reconstruction_error": 0.31486114859580994,
+        "is_anomaly": "True",
+        "threshold": 0.084528811275959,
+        "filename": "65003912-25-06-18 18.00-18.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.24503090977668762,
+        "is_anomaly": "True",
+        "threshold": 0.084528811275959,
+        "filename": "65003923-25-05-21 12.27-3.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.0001552752364659682,
+        "is_anomaly": "False",
+        "threshold": 0.084528811275959,
+        "filename": "65003924-25-06-16 21.50-6.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.0436728335916996,
+        "is_anomaly": "False",
+        "threshold": 0.084528811275959,
+        "filename": "65003916-25-05-15 20.46-0.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 283.2740783691406,
+        "is_anomaly": "True",
+        "threshold": 0.084528811275959,
+        "filename": "65003927-25-06-05 23.15-17.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.09057895839214325,
+        "is_anomaly": "True",
+        "threshold": 0.084528811275959,
+        "filename": "65003922-25-06-26 06.20-7.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.15215317904949188,
+        "is_anomaly": "True",
+        "threshold": 0.084528811275959,
+        "filename": "65003927-25-06-18 02.39-11.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.0025834152474999428,
+        "is_anomaly": "False",
+        "threshold": 0.084528811275959,
+        "filename": "65003911-25-06-13 14.34-8.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.08244331926107407,
+        "is_anomaly": "False",
+        "threshold": 0.084528811275959,
+        "filename": "65003928-25-06-23 23.05-15.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.022636868059635162,
+        "is_anomaly": "False",
+        "threshold": 0.084528811275959,
+        "filename": "65003908-25-06-24 22.10-25.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.06959591805934906,
+        "is_anomaly": "False",
+        "threshold": 0.084528811275959,
+        "filename": "65003927-25-06-24 21.41-38.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.0001669785415288061,
+        "is_anomaly": "False",
+        "threshold": 0.084528811275959,
+        "filename": "65003918-25-06-15 17.43-9.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.016106056049466133,
+        "is_anomaly": "False",
+        "threshold": 0.084528811275959,
+        "filename": "65003913-25-06-10 00.11-52.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.010805304162204266,
+        "is_anomaly": "False",
+        "threshold": 0.084528811275959,
+        "filename": "65003912-25-06-23 20.20-9.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.02834227681159973,
+        "is_anomaly": "False",
+        "threshold": 0.084528811275959,
+        "filename": "65003913-25-06-11 12.25-8.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.28728118538856506,
+        "is_anomaly": "True",
+        "threshold": 0.084528811275959,
+        "filename": "65003917-25-05-23 13.40-12.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.03229651600122452,
+        "is_anomaly": "False",
+        "threshold": 0.084528811275959,
+        "filename": "65003918-25-06-30 20.51-28.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.23943427205085754,
+        "is_anomaly": "True",
+        "threshold": 0.084528811275959,
+        "filename": "65003927-25-06-17 18.45-40.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.1561489701271057,
+        "is_anomaly": "True",
+        "threshold": 0.084528811275959,
+        "filename": "65003928-25-06-24 03.10-48.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.028840867802500725,
+        "is_anomaly": "False",
+        "threshold": 0.084528811275959,
+        "filename": "65003916-25-06-10 17.04-50.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.008791305124759674,
+        "is_anomaly": "False",
+        "threshold": 0.084528811275959,
+        "filename": "65003911-25-06-12 21.50-42.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.13449929654598236,
+        "is_anomaly": "True",
+        "threshold": 0.084528811275959,
+        "filename": "65003914-25-05-20 09.16-19.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.17232923209667206,
+        "is_anomaly": "True",
+        "threshold": 0.084528811275959,
+        "filename": "65003913-25-06-21 17.03-29.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.01918497122824192,
+        "is_anomaly": "False",
+        "threshold": 0.084528811275959,
+        "filename": "65003918-25-05-17 17.36-26.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.01595659926533699,
+        "is_anomaly": "False",
+        "threshold": 0.084528811275959,
+        "filename": "65003915-25-06-12 04.12-31.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.1486496478319168,
+        "is_anomaly": "True",
+        "threshold": 0.084528811275959,
+        "filename": "65003926-25-06-07 04.29-36.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.04531460627913475,
+        "is_anomaly": "False",
+        "threshold": 0.084528811275959,
+        "filename": "65003927-25-06-30 10.46-30.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.3769078850746155,
+        "is_anomaly": "True",
+        "threshold": 0.084528811275959,
+        "filename": "65003908-25-05-13 00.01-51.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.04177411273121834,
+        "is_anomaly": "False",
+        "threshold": 0.084528811275959,
+        "filename": "65003916-25-06-12 03.25-46.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.08497744053602219,
+        "is_anomaly": "True",
+        "threshold": 0.084528811275959,
+        "filename": "65003917-25-06-16 02.25-11.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.00014907297736499459,
+        "is_anomaly": "False",
+        "threshold": 0.084528811275959,
+        "filename": "65003911-25-07-23 19.43-39.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.09027373045682907,
+        "is_anomaly": "True",
+        "threshold": 0.084528811275959,
+        "filename": "65003910-25-06-16 04.25-7.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.000173726977664046,
+        "is_anomaly": "False",
+        "threshold": 0.084528811275959,
+        "filename": "65003914-25-06-11 04.00-44.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.3326334059238434,
+        "is_anomaly": "True",
+        "threshold": 0.084528811275959,
+        "filename": "65003926-25-05-20 06.45-0.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.2090577930212021,
+        "is_anomaly": "True",
+        "threshold": 0.084528811275959,
+        "filename": "65003914-25-05-26 14.25-3.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.0001094330582418479,
+        "is_anomaly": "False",
+        "threshold": 0.084528811275959,
+        "filename": "65003927-25-06-27 15.00-45.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.215119406580925,
+        "is_anomaly": "True",
+        "threshold": 0.084528811275959,
+        "filename": "65003915-25-06-11 15.20-9.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.005576510913670063,
+        "is_anomaly": "False",
+        "threshold": 0.084528811275959,
+        "filename": "65003927-25-05-24 03.57-20.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.11167243868112564,
+        "is_anomaly": "True",
+        "threshold": 0.084528811275959,
+        "filename": "65003928-25-06-10 17.00-7.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.027047887444496155,
+        "is_anomaly": "False",
+        "threshold": 0.084528811275959,
+        "filename": "65003916-25-06-18 04.19-10.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.028153005987405777,
+        "is_anomaly": "False",
+        "threshold": 0.084528811275959,
+        "filename": "65003918-25-05-26 01.08-27.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.03842977061867714,
+        "is_anomaly": "False",
+        "threshold": 0.084528811275959,
+        "filename": "65003923-25-05-13 22.02-14.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.02903328277170658,
+        "is_anomaly": "False",
+        "threshold": 0.084528811275959,
+        "filename": "65003911-25-06-29 00.16-41.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.032547999173402786,
+        "is_anomaly": "False",
+        "threshold": 0.084528811275959,
+        "filename": "65003926-25-06-26 15.26-35.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.052176572382450104,
+        "is_anomaly": "False",
+        "threshold": 0.084528811275959,
+        "filename": "65003924-25-05-28 00.30-5.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.0820097103714943,
+        "is_anomaly": "False",
+        "threshold": 0.084528811275959,
+        "filename": "65003917-25-06-12 06.25-7.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.0456530787050724,
+        "is_anomaly": "False",
+        "threshold": 0.084528811275959,
+        "filename": "65003919-25-05-14 22.36-0.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.11954350769519806,
+        "is_anomaly": "True",
+        "threshold": 0.084528811275959,
+        "filename": "65003918-25-05-27 19.36-13.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.03626442700624466,
+        "is_anomaly": "False",
+        "threshold": 0.084528811275959,
+        "filename": "65003929-25-05-24 06.43-32.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.1842738837003708,
+        "is_anomaly": "True",
+        "threshold": 0.084528811275959,
+        "filename": "65003928-25-05-14 19.30-16.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.09933695942163467,
+        "is_anomaly": "True",
+        "threshold": 0.084528811275959,
+        "filename": "65003927-25-06-05 15.45-6.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.08503150194883347,
+        "is_anomaly": "True",
+        "threshold": 0.084528811275959,
+        "filename": "65003923-25-05-22 18.08-22.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.4450084865093231,
+        "is_anomaly": "True",
+        "threshold": 0.084528811275959,
+        "filename": "65003926-25-05-26 20.00-2.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.06367620825767517,
+        "is_anomaly": "False",
+        "threshold": 0.084528811275959,
+        "filename": "65003925-25-06-12 05.33-21.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.030340971425175667,
+        "is_anomaly": "False",
+        "threshold": 0.084528811275959,
+        "filename": "65003916-25-06-29 12.08-23.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.01752486079931259,
+        "is_anomaly": "False",
+        "threshold": 0.084528811275959,
+        "filename": "65003916-25-06-20 13.10-24.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 3.0055129528045654,
+        "is_anomaly": "True",
+        "threshold": 0.084528811275959,
+        "filename": "65003929-25-05-22 22.56-43.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.37123680114746094,
+        "is_anomaly": "True",
+        "threshold": 0.084528811275959,
+        "filename": "65003913-25-05-26 00.31-33.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.0006365217850543559,
+        "is_anomaly": "False",
+        "threshold": 0.084528811275959,
+        "filename": "65003924-25-05-27 19.11-4.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.3333679437637329,
+        "is_anomaly": "True",
+        "threshold": 0.084528811275959,
+        "filename": "65003923-25-05-17 02.45-1.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.021952955052256584,
+        "is_anomaly": "False",
+        "threshold": 0.084528811275959,
+        "filename": "65003922-25-06-30 01.45-53.csv",
+        "true_label": "fault"
+      },
+      {
+        "reconstruction_error": 0.04834095388650894,
+        "is_anomaly": "False",
+        "threshold": 0.084528811275959,
+        "filename": "65003914-25-06-18 05.30-47.csv",
+        "true_label": "fault"
+      }
+    ]
+  },
+  "evaluation_metrics": {
+    "total_faults": 62,
+    "detected_faults": 26,
+    "detection_rate": 0.41935483870967744,
+    "avg_reconstruction_error": 4.71463650773078,
+    "min_reconstruction_error": 0.0001094330582418479,
+    "max_reconstruction_error": 283.2740783691406,
+    "std_reconstruction_error": 35.66792816257863,
+    "threshold": 0.084528811275959
+  }
+}
